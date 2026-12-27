@@ -1,47 +1,72 @@
 
 <div align="center">
 
-# 👨‍💻 STUDIO CYBER DEVELOPMENT
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,50:102A43,100:00D4FF&height=220&section=header&text=STUDIO%20CYBER&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20GAME%20DEVELOPMENT&descAlignY=60&descSize=13" width="100%" />
 
-### 🚀 Cyber Developer | Programmer | Game Developer
+### `Building the Future Through Code.`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub;C%2B%2B+Developer;Unity+Game+Developer;Always+Learning+New+Things" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Software+Developer;C%2B%2B+Programmer;Unity+Game+Developer;Creative+Problem+Solver;Engineering+Digital+Experiences" />
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-0D1117?style=for-the-badge&logo=github)](https://github.com/YOUR_USERNAME)
 
 </div>
 
 ---
 
-## 👋 About Me
+## ◈ ABOUT THE DEVELOPER
 
-- 💻 C++ Programmer
-- 🎮 Unity Game Developer
-- 🌐 Web Developer
-- 🔥 Passionate about Technology
-- 🚀 Building Creative Projects
+> Designing intelligent solutions. Engineering powerful systems. Creating extraordinary digital experiences.
 
-## 🛠️ My Skills
+- **Focus:** Software Engineering & Game Development
+- **Language:** C++
+- **Engine:** Unity
+- **Mindset:** Innovation · Precision · Continuous Learning
+- **Mission:** Transforming ideas into technology.
 
-![C++](https://skillicons.dev/icons?i=cpp)
-![Unity](https://skillicons.dev/icons?i=unity)
-![Python](https://skillicons.dev/icons?i=python)
-![HTML](https://skillicons.dev/icons?i=html)
-![CSS](https://skillicons.dev/icons?i=css)
-![JavaScript](https://skillicons.dev/icons?i=js)
-![Git](https://skillicons.dev/icons?i=git)
-![GitHub](https://skillicons.dev/icons?i=github)
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
-
-## 🔥 Contribution Streak
-
-![Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight)
-
----
+## ◈ TECHNOLOGY STACK
 
 <div align="center">
 
-### ⚡ Code • Create • Innovate ⚡
+### PROGRAMMING
+<img src="https://skillicons.dev/icons?i=cpp,python,js" />
+
+### GAME DEVELOPMENT
+<img src="https://skillicons.dev/icons?i=unity,cs" />
+
+### DEVELOPMENT TOOLS
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" />
 
 </div>
+
+---
+
+## ◈ GITHUB ANALYTICS
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080B16&title_color=00D4FF&icon_color=00D4FF" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=080B16&title_color=00D4FF" />
+
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=080B16&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" />
+
+</div>
+
+---
+
+## ◈ DEVELOPER PHILOSOPHY
+
+<div align="center">
+
+`THINK DEEPER.`
+
+`CODE SMARTER.`
+
+`BUILD BEYOND LIMITS.`
+
+### SYSTEM STATUS: ALWAYS EVOLVING.
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:102A43,100:080B16&height=120&section=footer" width="100%" />
+

@@ -1,24 +1,47 @@
-# Skill
-# 👋 Studio Cyber Development
 
-### 🖥️ Keterampilan Saya
+<div align="center">
 
-**Bahasa Pemrograman**
+# 👨‍💻 STUDIO CYBER DEVELOPMENT
 
-![My Skills](https://skillicons.dev/icons?i=html,css,js,python,php)
+### 🚀 Cyber Developer | Programmer | Game Developer
 
-**Alat Pengembangan**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub;C%2B%2B+Developer;Unity+Game+Developer;Always+Learning+New+Things" />
 
-![Tools](https://skillicons.dev/icons?i=git,github,vscode)
-
-
-## 🚀 developer game engine 
-
-### 💻 Programming Languages
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-
-### 🎮 Game Development
-![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
+</div>
 
 ---
-© Studio Cyber Development
+
+## 👋 About Me
+
+- 💻 C++ Programmer
+- 🎮 Unity Game Developer
+- 🌐 Web Developer
+- 🔥 Passionate about Technology
+- 🚀 Building Creative Projects
+
+## 🛠️ My Skills
+
+![C++](https://skillicons.dev/icons?i=cpp)
+![Unity](https://skillicons.dev/icons?i=unity)
+![Python](https://skillicons.dev/icons?i=python)
+![HTML](https://skillicons.dev/icons?i=html)
+![CSS](https://skillicons.dev/icons?i=css)
+![JavaScript](https://skillicons.dev/icons?i=js)
+![Git](https://skillicons.dev/icons?i=git)
+![GitHub](https://skillicons.dev/icons?i=github)
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+
+## 🔥 Contribution Streak
+
+![Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight)
+
+---
+
+<div align="center">
+
+### ⚡ Code • Create • Innovate ⚡
+
+</div>

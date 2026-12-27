@@ -70,3 +70,23 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:102A43,100:080B16&height=120&section=footer" width="100%" />
 
+# 🚀 NEXUS AI
+
+### Next Generation Artificial Intelligence Ecosystem
+
+![Python](https://img.shields.io/badge/Python-3.11+-blue)
+![C++](https://img.shields.io/badge/C++-20-blue)
+![Unity](https://img.shields.io/badge/Unity-Game%20AI-black)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-green)
+![AI](https://img.shields.io/badge/AI-Machine%20Learning-purple)
+
+## Modules
+- NEXUS Chat
+- NEXUS Code
+- NEXUS Cyber
+- NEXUS Voice
+- NEXUS Vision
+- NEXUS Game
+
+## Vision
+Building an advanced modular AI ecosystem.

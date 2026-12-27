@@ -1,42 +1,138 @@
 
+<!-- ================================================= -->
+<!--              STUDIO CYBER PROFILE                 -->
+<!--              FUTURISTIC TECHNOLOGY                 -->
+<!-- ================================================= -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,50:102A43,100:00D4FF&height=220&section=header&text=STUDIO%20CYBER&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20GAME%20DEVELOPMENT&descAlignY=60&descSize=13" width="100%" />
+<!-- BANNER -->
+<img src="assets/banner.png" width="100%" alt="Studio Cyber Futuristic Banner"/>
 
-### `Building the Future Through Code.`
+<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Software+Developer;C%2B%2B+Programmer;Unity+Game+Developer;Creative+Problem+Solver;Engineering+Digital+Experiences" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=AI+%26+Machine+Learning+Developer;Python+%7C+C%2B%2B+%7C+JavaScript;Unity+%26+Game+Development;Cybersecurity+%26+Software+Engineering;Building+The+Future+With+Code" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-0D1117?style=for-the-badge&logo=github)](https://github.com/Dimasadisaputra-development/)
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=00d9ff&style=for-the-badge&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&color=6366f1&label=FOLLOWERS)
+![Stars](https://img.shields.io/github/stars/YOUR_USERNAME?style=for-the-badge&color=8b5cf6&label=TOTAL+STARS)
 
 </div>
 
 ---
 
-## ◈ ABOUT THE DEVELOPER
+## ◈ ABOUT ME
 
-> Designing intelligent solutions. Engineering powerful systems. Creating extraordinary digital experiences.
+```python
+class StudioCyber:
+    def __init__(self):
+        self.identity = "Studio Cyber"
+        self.title = "Software & AI Developer"
 
-- **Focus:** Software Engineering & Game Development
-- **Language:** C++
-- **Engine:** Unity
-- **Mindset:** Innovation · Precision · Continuous Learning
-- **Mission:** Transforming ideas into technology.
+        self.specialization = [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Deep Learning",
+            "Software Engineering",
+            "Game Development",
+            "Cybersecurity",
+            "Web & App Development"
+        ]
+
+        self.languages = [
+            "Python",
+            "C++",
+            "JavaScript",
+            "TypeScript"
+        ]
+
+        self.mission = "Build technology for the future."
+
+    def create(self):
+        return "Dream. Code. Build. Innovate."
+
+
+developer = StudioCyber()
+print(developer.create())
+```
+
+- 🔭 Exploring Artificial Intelligence and modern software engineering.
+- 🧠 Learning Machine Learning, Deep Learning and Neural Networks.
+- ⚙️ Building applications, automation systems and intelligent tools.
+- 🎮 Exploring Unity, C++ and game development.
+- 🔐 Studying cybersecurity and secure software development.
+- 🌐 Creating modern web and mobile applications.
+
+**MISSION:** Engineering Intelligence. Building Tomorrow.
+
+---
 
 ## ◈ TECHNOLOGY STACK
 
+### 01 — Programming Languages
+
 <div align="center">
 
-### PROGRAMMING
-<img src="https://skillicons.dev/icons?i=cpp,python,js" />
-
-### GAME DEVELOPMENT
-<img src="https://skillicons.dev/icons?i=unity,cs" />
-
-### DEVELOPMENT TOOLS
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" />
+<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,java,c,cs&theme=dark" />
 
 </div>
+
+### 02 — AI & Machine Learning
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" />
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+</div>
+
+### 03 — Game Development
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=unity,unreal,cs,cpp&theme=dark" />
+
+</div>
+
+### 04 — Web & App Development
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,fastapi,flutter&theme=dark" />
+
+</div>
+
+### 05 — Cybersecurity & Infrastructure
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=linux,kali,bash,docker,git,github,vscode&theme=dark" />
+
+</div>
+
+---
+
+## ◈ FEATURED PROJECTS
+
+<div align="center">
+
+| Project | Description | Technology |
+|:---|:---|:---|
+| 🤖 AI Assistant | Intelligent AI assistant | Python, AI |
+| 🧠 Neural Network | Machine learning experiments | Python, PyTorch |
+| ⚡ Automation System | Smart workflow automation | Python |
+| 🎮 Cyber Game | Interactive game development | Unity, C++ |
+| 🔐 Cyber Security Lab | Security learning tools | Python, Linux |
+| 🌐 Web Platform | Modern full-stack applications | JavaScript, React |
+
+</div>
+
+> Project names above are planned portfolio ideas. Replace them with your actual repositories when published.
 
 ---
 
@@ -44,134 +140,61 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080B16&title_color=00D4FF&icon_color=00D4FF" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=8B5CF6&text_color=FFFFFF" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=080B16&title_color=00D4FF" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=FFFFFF" />
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=080B16&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" />
+<br/>
 
-</div>
-
----
-
-## ◈ DEVELOPER PHILOSOPHY
-
-<div align="center">
-
-`THINK DEEPER.`
-
-`CODE SMARTER.`
-
-`BUILD BEYOND LIMITS.`
-
-### SYSTEM STATUS: ALWAYS EVOLVING.
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:102A43,100:080B16&height=120&section=footer" width="100%" />
-
-# 🚀 NEXUS AI
-
-### Next Generation Artificial Intelligence Ecosystem
-
-![Python](https://img.shields.io/badge/Python-3.11+-blue)
-![C++](https://img.shields.io/badge/C++-20-blue)
-![Unity](https://img.shields.io/badge/Unity-Game%20AI-black)
-![FastAPI](https://img.shields.io/badge/FastAPI-Backend-green)
-![AI](https://img.shields.io/badge/AI-Machine%20Learning-purple)
-
-## Modules
-- NEXUS Chat
-- NEXUS Code
-- NEXUS Cyber
-- NEXUS Voice
-- NEXUS Vision
-- NEXUS Game
-
-## Vision
-Building an advanced modular AI ecosystem.
-<div align="center">
-
-# ⚡ STUDIO CYBER
-
-### AI ENGINEER • SOFTWARE DEVELOPER • GAME DEVELOPER
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Building+Artificial+Intelligence;Developing+Advanced+Software;Exploring+Neural+Networks;Creating+The+Future+With+Code" />
+<img width="75%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=8B5CF6&currStreakLabel=00E5FF" />
 
 </div>
 
 ---
 
-## 🧠 ABOUT ME
-
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Studio Cyber"
-        self.role = "AI & Software Developer"
-        self.languages = [
-            "Python", "C++", "JavaScript",
-            "TypeScript", "Java"
-        ]
-        self.interests = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Deep Learning",
-            "Game Development",
-            "Cybersecurity",
-            "Software Engineering"
-        ]
-
-    def mission(self):
-        return "Building intelligent technology."
-```
-
-## ⚡ TECHNOLOGY STACK
-
-### Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-
-### AI & Machine Learning
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenAI](https://img.shields.io/badge/AI-412991?style=for-the-badge&logo=openai&logoColor=white)
-
-### Game Development
-![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
-![Unreal Engine](https://img.shields.io/badge/Unreal-313131?style=for-the-badge&logo=unrealengine&logoColor=white)
-
-### Tools & Technologies
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
----
-
-## 🚀 DEVELOPMENT PROJECTS
-
-| Project | Description |
-|---|---|
-| 🤖 AI System | Intelligent AI assistant |
-| 🧠 Neural Network | Deep learning experiments |
-| ⚡ Automation | Smart automation tools |
-| 🎮 Game Engine | Game development |
-| 🔐 Cyber Tools | Security learning projects |
-| 🌐 Web Platform | Modern web applications |
-
-## 📊 GITHUB STATISTICS
+## ◈ CONTRIBUTION GRAPH
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0D1117&color=00E5FF&line=6366F1&point=FFFFFF&area=true&hide_border=true" width="100%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+</div>
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+---
+
+## ◈ GITHUB TROPHIES
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=discord&no-frame=true&no-bg=true&margin-w=5&column=6" width="100%"/>
+
+</div>
+
+---
+
+## ◈ DEVELOPMENT ROADMAP
+
+- [ ] Master Python Programming
+- [ ] Build AI Assistant
+- [ ] Study Machine Learning
+- [ ] Explore Deep Learning
+- [ ] Develop C++ Applications
+- [ ] Create Unity Games
+- [ ] Build Full-Stack Applications
+- [ ] Study Cybersecurity
+- [ ] Build Advanced AI Projects
+- [ ] Develop Open Source Software
+
+---
+
+## ◈ CONNECT WITH ME
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black)](YOUR_PORTFOLIO_URL)
 
 </div>
 
@@ -179,8 +202,13 @@ class Developer:
 
 <div align="center">
 
-### ⚡ BUILD • INNOVATE • CREATE
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:00E5FF,100:111827&height=120&section=footer"/>
 
-**"The future is built with code."**
+### ⚡ DREAM • CODE • BUILD • INNOVATE
+
+**"The future is not something we wait for. It's something we build."**
+
+<sub>STUDIO CYBER © 2026 | FUTURISTIC TECHNOLOGY</sub>
 
 </div>
+

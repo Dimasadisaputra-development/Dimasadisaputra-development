@@ -99,15 +99,7 @@ Mindset: Learn | Build | Improve | Innovate
 
 ---
 
-## 📈 CONTRIBUTION ACTIVITY
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0D1117&color=00E5FF&line=9D4EDD&point=FFFFFF&area=true&hide_border=true&custom_title=CYBER%20DEVELOPMENT%20ACTIVITY" width="100%"/>
-
-</div>
-
----
 
 ## 🐍 CONTRIBUTION SNAKE
 

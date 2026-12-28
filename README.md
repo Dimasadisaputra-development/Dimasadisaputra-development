@@ -79,7 +79,7 @@ Mindset: Learn | Build | Improve | Innovate
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=donut-vertical&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=FFFFFF" height="300"/>
+
 
 <br/><br/>
 

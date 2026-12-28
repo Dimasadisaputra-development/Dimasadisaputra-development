@@ -75,9 +75,6 @@ Mindset: Learn | Build | Improve | Innovate
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&count_private=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=9D4EDD&text_color=FFFFFF" width="95%" />
-
-<br/><br/>
 
 
 

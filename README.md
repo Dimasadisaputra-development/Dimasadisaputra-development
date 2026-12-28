@@ -1,127 +1,93 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090B16,50:142B52,100:00CFFF&height=220&section=header&text=STUDIO%20CYBER&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=DEVELOPMENT%20%7C%20TECHNOLOGY%20%7C%20CREATIVITY&descSize=13&descAlignY=58" width="100%" alt="Studio Cyber banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:1d4ed8,100:7c3aed&height=220&section=header&text=STUDIO%20CYBER%20DEVELOPMENT&fontSize=35&fontColor=ffffff&fontAlignY=38&desc=Building%20Ideas%20Into%20Digital%20Reality&descAlignY=58&animation=fadeIn" width="100%"/>
 
-<br/>
+# ⚡ STUDIO CYBER DEVELOPMENT
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=16&pause=1200&color=00CFFF&center=true&vCenter=true&width=600&lines=Artificial+Intelligence+Engineer;Unity+Game+Developer;Creative+Writer+%26+Novel+Creator;Digital+Creator+%7C+Future+Builder" alt="Animated introduction"/>
+### `CREATIVITY × TECHNOLOGY × INNOVATION`
 
-<br/><br/>
+**Welcome to my digital universe.**
 
-<img src="https://img.shields.io/badge/AI-ENGINEERING-101B30?style=flat-square&logo=openai&logoColor=00CFFF"/>
-<img src="https://img.shields.io/badge/UNITY-GAME_DEV-101B30?style=flat-square&logo=unity&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/CREATIVE-WRITING-101B30?style=flat-square&logo=bookstack&logoColor=9D8CFF"/>
+I create, develop, analyze, and transform ideas into digital experiences.
 
-</div>
-
----
-
-<div align="center">
-
-### ◈ ABOUT ME
-
-*Technology is my playground. Creativity is my power.*
-
-</div>
-
-I'm a digital creator interested in artificial intelligence, game development, software engineering, data management, and creative storytelling.
-
-| FIELD | SPECIALIZATION |
-|:--|:--|
-| 🤖 AI Engineering | Intelligent Systems & AI |
-| 🎮 Game Development | Unity Engine & C# |
-| ✍️ Creative Writing | Novel & Storytelling |
-| 📊 Data Entry | Data Processing |
-| 💻 Development | Digital Solutions |
-
----
-
-<div align="center">
-
-### ◈ TECHNOLOGY & TOOLS
-
-<img src="https://skillicons.dev/icons?i=unity,cs,python,html,css,js,git,github,vscode&theme=dark" alt="Technology icons"/>
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/)
+[![Developer](https://img.shields.io/badge/Developer-Creator-2563EB?style=for-the-badge&logo=visualstudiocode)](#)
+[![AI](https://img.shields.io/badge/AI-Explorer-8B5CF6?style=for-the-badge&logo=openai)](#)
 
 </div>
 
 ---
 
+## 👨‍💻 ABOUT ME
+
+```yaml
+Name: Studio Cyber Development
+Role: Independent Developer & Digital Creator
+
+Specializations:
+  - Android Application Development
+  - Artificial Intelligence Engineering
+  - Game Development
+  - Data Entry & Data Analysis
+  - Novel Writing & Creative Writing
+  - Digital Technology
+
+Mission: Turning Ideas Into Reality
+Mindset: Learn | Build | Improve | Innovate
+```
+
+## 🚀 WHAT I DO
+
+| Field | Specialization |
+|---|---|
+| 💻 Development | Android Applications |
+| 🤖 Artificial Intelligence | AI Engineering |
+| 🎮 Game Development | Unity & Godot |
+| 📊 Data | Data Entry & Analysis |
+| 📚 Writing | Novel & Story Creation |
+| 🎨 Creativity | Digital Innovation |
+
+## 🛠️ TECHNOLOGY & TOOLS
+
 <div align="center">
 
-### ◈ CREATIVE UNIVERSE
+<img src="https://skillicons.dev/icons?i=html,css,js,python,cs,java,unity,godot,git,github,vscode,androidstudio&theme=dark" />
 
 </div>
 
-<table>
-<tr>
-<td width="50%" align="center">
+## 🧠 CURRENT FOCUS
 
-**🤖 ARTIFICIAL INTELLIGENCE**
+- Building Android applications.
+- Exploring Artificial Intelligence.
+- Learning game development with Unity and Godot.
+- Improving programming and data analysis skills.
+- Creating digital projects and creative stories.
 
-Exploring intelligent technology and AI innovation.
-
-</td>
-<td width="50%" align="center">
-
-**🎮 GAME DEVELOPMENT**
-
-Building interactive experiences with Unity.
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-
-**✍️ NOVEL CREATION**
-
-Creating fictional worlds and original stories.
-
-</td>
-<td width="50%" align="center">
-
-**📊 DATA MANAGEMENT**
-
-Organizing information with accuracy and precision.
-
-</td>
-</tr>
-</table>
-
----
+## 📊 GITHUB STATISTICS
 
 <div align="center">
 
-### ◈ GITHUB OVERVIEW
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=090B16&title_color=00CFFF&icon_color=9D8CFF&text_color=E6EDF3&rank_icon=github" width="95%" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
 
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=090B16&title_color=00CFFF&text_color=E6EDF3" width="75%" alt="Programming languages"/>
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
 
 </div>
 
----
+## 🌐 DEVELOPER PHILOSOPHY
+
+> "Great things are not built in a day. They are built through curiosity, consistency, and innovation."
+
+**Think Beyond Limits. Build Beyond Expectations.**
 
 <div align="center">
 
-### ◈ PERSONAL PHILOSOPHY
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:1d4ed8,100:020617&height=120&section=footer"/>
 
-*"Imagine beyond limits. Create beyond expectations."*
+**© STUDIO CYBER DEVELOPMENT**
 
-**CODE · CREATE · INNOVATE · EVOLVE**
-
-<br/>
-
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20GITHUB-090B16?style=for-the-badge&logo=github&logoColor=00CFFF"/>
-</a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00CFFF,50:142B52,100:090B16&height=120&section=footer" width="100%" alt="Footer banner"/>
-
-**STUDIO CYBER DEVELOPMENT © 2026**
+`DESIGN · DEVELOP · INNOVATE`
 
 </div>

@@ -1,131 +1,75 @@
 
+---
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,40:101B40,100:00D9FF&height=230&section=header&text=STUDIO%20CYBER&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=DEVELOPMENT%20%7C%20AI%20%7C%20CREATIVITY&descSize=16&descAlignY=58&animation=fadeIn" width="100%"/>
+# ◈ GITHUB INTELLIGENCE CENTER ◈
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+digital+universe;AI+Engineering+%7C+Game+Development;Unity+Developer+%7C+Creative+Writer;Imagine+%E2%80%A2+Create+%E2%80%A2+Innovate" />
+`DATA ANALYTICS` · `CODE METRICS` · `PERFORMANCE`
+
+<img src="https://img.shields.io/badge/ANALYTICS-ACTIVE-00D9FF?style=for-the-badge&logo=databricks&logoColor=white"/>
+
+</div>
+
+## 📊 01 — CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=080B18&color=00D9FF&line=7B61FF&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
+
+</div>
+
+## 📈 02 — CODING PERFORMANCE
+
+<div align="center">
+
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=github_dark"/>
 
 <br/>
 
-**ARTIFICIAL INTELLIGENCE · GAME DEVELOPMENT · CREATIVE WORLD**
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YOUR_USERNAME&theme=github_dark"/>
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=YOUR_USERNAME&theme=github_dark"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/AI_ENGINEER-080B18?style=for-the-badge&logo=openai&logoColor=00D9FF"/>
-<img src="https://img.shields.io/badge/UNITY_DEVELOPER-080B18?style=for-the-badge&logo=unity&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/CREATIVE_WRITER-080B18?style=for-the-badge&logo=bookstack&logoColor=9D8CFF"/>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YOUR_USERNAME&theme=github_dark"/>
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YOUR_USERNAME&theme=github_dark&utcOffset=7"/>
 
 </div>
 
----
+## 🏆 03 — ACHIEVEMENTS
 
 <div align="center">
 
-## ◈ THE DIGITAL IDENTITY ◈
-
-*Where technology meets imagination.*
+<img width="95%" src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=4"/>
 
 </div>
 
-I'm a digital creator exploring the world of Artificial Intelligence, software development, game engineering, and creative storytelling.
-
-I believe every idea has the potential to become something extraordinary.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 AI ENGINEERING
-Exploring intelligent systems, AI technology, and automation.
-
-### 🎮 GAME DEVELOPMENT
-Creating interactive digital worlds with Unity Engine and C#.
-
-</td>
-<td width="50%" valign="top">
-
-### ✍️ NOVEL & STORYTELLING
-Writing original stories, fiction, and imaginative worlds.
-
-### 📊 DATA ENTRY
-Organizing, processing, and managing digital information.
-
-</td>
-</tr>
-</table>
-
----
+## 🔥 04 — CONTRIBUTION STREAK
 
 <div align="center">
 
-## ◈ TECHNOLOGY ARSENAL ◈
-
-<img src="https://skillicons.dev/icons?i=unity,cs,python,html,css,js,git,github,vscode&theme=dark" />
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=080B18&ring=00D9FF&fire=7B61FF&currStreakLabel=00D9FF"/>
 
 </div>
 
----
+## 🧠 05 — DEVELOPMENT INSIGHTS
 
-## ◈ PROJECTS & CREATIVE WORK
-
-| Project | Category |
+| Metric | Analysis |
 |:--|:--|
-| 🤖 AI Experiments | Artificial Intelligence |
-| 🎮 Unity Projects | Game Development |
-| 💻 Digital Applications | Software Engineering |
-| 📖 Original Novels | Creative Writing |
-| 📊 Data Projects | Data Management |
-
----
-
-<div align="center">
-
-## ◈ GITHUB STATISTICS ◈
-
-<img width="90%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=080B18&title_color=00D9FF&icon_color=9D8CFF&text_color=FFFFFF"/>
-
-<br/>
-
-<img width="90%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=080B18&title_color=00D9FF&text_color=FFFFFF"/>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&hide_border=true&background=080B18&ring=00D9FF&fire=9D8CFF&currStreakLabel=00D9FF&sideLabels=FFFFFF&dates=888888" width="90%"/>
-
-</div>
-
----
+| Repository Activity | Project development |
+| Language Distribution | Programming diversity |
+| Commit History | Coding consistency |
+| Contribution Graph | Development activity |
+| Productive Time | Coding time patterns |
+| Achievement System | GitHub milestones |
 
 <div align="center">
 
-## ◈ MY PHILOSOPHY ◈
+### `ANALYZE` · `OPTIMIZE` · `EVOLVE`
 
-### "DREAM IN CODE. CREATE WITH PURPOSE."
-
-*Think beyond boundaries.*
-
-*Build beyond expectations.*
-
-*Let imagination become reality.*
-
-<br/>
-
-## ◈ CONNECT WITH ME ◈
-
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GITHUB-My_Profile-080B18?style=for-the-badge&logo=github&logoColor=00D9FF"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=101B40&label=PROFILE+VISITORS"/>
-
-<br/><br/>
-
-**STUDIO CYBER DEVELOPMENT**
-
-`CODE` • `CREATE` • `INNOVATE` • `EVOLVE`
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:101B40,100:050816&height=140&section=footer" width="100%"/>
+*Every commit tells a story. Every project builds the future.*
 
 </div>

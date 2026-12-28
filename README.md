@@ -87,29 +87,6 @@ Mindset: Learn | Build | Improve | Innovate
 
 </div>
 
----
-
-## 🏆 GITHUB TROPHIES
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=algolia&no-frame=true&no-bg=true&column=4&margin-w=10" width="100%"/>
-
-</div>
-
----
-
-
-
-## 🐍 CONTRIBUTION SNAKE
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-
-</div>
-
----
 
 <div align="center">
 

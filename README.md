@@ -84,21 +84,7 @@ Mindset: Learn | Build | Improve | Innovate
 
 </div>
 
-<h2 align="center">⚡ GITHUB CYBER STATISTICS</h2>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=080D18&title_color=00FFFF&icon_color=8B5CF6&text_color=FFFFFF" width="49%"/>
-
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=USERNAME&theme=tokyonight&hide_border=true&background=080D18&ring=00FFFF&fire=8B5CF6&currStreakLabel=00FFFF" width="49%"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=USERNAME&bg_color=080D18&color=00FFFF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" width="100%"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=080D18&title_color=00FFFF&text_color=FFFFFF"/>
-</p>
 
 
 

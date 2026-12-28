@@ -1,75 +1,95 @@
 
+<div align="center">
+
+# ⚡ STUDIO CYBER DEVELOPMENT
+
+### `ARTIFICIAL INTELLIGENCE` · `GAME DEVELOPMENT` · `CREATIVE`
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B18,50:142B52,100:00D9FF&height=180&section=header&text=CYBER%20DEVELOPMENT&fontSize=38&fontColor=FFFFFF&animation=fadeIn" width="100%" alt="Studio Cyber Development banner"/>
+
+**AI ENGINEER | UNITY GAME DEVELOPER | NOVEL CREATOR**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github)](https://github.com/YOUR_USERNAME)
+[![Unity](https://img.shields.io/badge/Unity-Game%20Development-111827?style=for-the-badge&logo=unity)](https://unity.com/)
+[![AI](https://img.shields.io/badge/AI-Engineering-111827?style=for-the-badge&logo=openai)](https://openai.com/)
+
+</div>
+
+---
+
+## ◈ ABOUT ME
+
+A creative developer combining technology, artificial intelligence, and storytelling.
+
+I explore new ideas, develop digital projects, and build creative experiences.
+
+| Expertise | Focus |
+|:--|:--|
+| 🤖 AI Engineer | Artificial Intelligence |
+| 🎮 Game Developer | Unity Engine & C# |
+| ✍️ Novel Creator | Fiction & Storytelling |
+| 📊 Data Entry | Data Management |
+| 💻 Developer | Software & Applications |
+
+---
+
+## ◈ TECHNOLOGY STACK
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=unity,cs,python,html,css,js,git,github,vscode&theme=dark" alt="Technology stack icons"/>
+
+</div>
+
+---
+
+## ◈ DEVELOPMENT GOALS
+
+- [ ] Explore Artificial Intelligence.
+- [ ] Build AI-powered applications.
+- [ ] Develop Android games with Unity.
+- [ ] Create original novels.
+- [ ] Build software projects.
+- [ ] Improve programming skills.
+
+---
+
+## ◈ GITHUB ANALYTICS
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" width="95%" alt="GitHub statistics"/>
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" width="95%" alt="Most used programming languages"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub contribution activity"/>
+
+</div>
+
+---
+
+## ◈ MY PHILOSOPHY
+
+<div align="center">
+
+### "IMAGINE BEYOND LIMITS."
+
+**Think. Create. Innovate. Evolve.**
+
+</div>
+
 ---
 
 <div align="center">
 
-# ◈ GITHUB INTELLIGENCE CENTER ◈
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:142B52,100:080B18&height=120&section=footer" width="100%" alt="Decorative footer"/>
 
-`DATA ANALYTICS` · `CODE METRICS` · `PERFORMANCE`
+**STUDIO CYBER DEVELOPMENT**
 
-<img src="https://img.shields.io/badge/ANALYTICS-ACTIVE-00D9FF?style=for-the-badge&logo=databricks&logoColor=white"/>
-
-</div>
-
-## 📊 01 — CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=080B18&color=00D9FF&line=7B61FF&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
-
-</div>
-
-## 📈 02 — CODING PERFORMANCE
-
-<div align="center">
-
-<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=github_dark"/>
-
-<br/>
-
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YOUR_USERNAME&theme=github_dark"/>
-
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=YOUR_USERNAME&theme=github_dark"/>
-
-<br/>
-
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YOUR_USERNAME&theme=github_dark"/>
-
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YOUR_USERNAME&theme=github_dark&utcOffset=7"/>
-
-</div>
-
-## 🏆 03 — ACHIEVEMENTS
-
-<div align="center">
-
-<img width="95%" src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=4"/>
-
-</div>
-
-## 🔥 04 — CONTRIBUTION STREAK
-
-<div align="center">
-
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=080B18&ring=00D9FF&fire=7B61FF&currStreakLabel=00D9FF"/>
-
-</div>
-
-## 🧠 05 — DEVELOPMENT INSIGHTS
-
-| Metric | Analysis |
-|:--|:--|
-| Repository Activity | Project development |
-| Language Distribution | Programming diversity |
-| Commit History | Coding consistency |
-| Contribution Graph | Development activity |
-| Productive Time | Coding time patterns |
-| Achievement System | GitHub milestones |
-
-<div align="center">
-
-### `ANALYZE` · `OPTIMIZE` · `EVOLVE`
-
-*Every commit tells a story. Every project builds the future.*
+`CODE` · `CREATE` · `INNOVATE` · `EVOLVE`
 
 </div>

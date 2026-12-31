@@ -1,19 +1,15 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:1d4ed8,100:7c3aed&height=220&section=header&text=STUDIO%20CYBER%20DEVELOPMENT&fontSize=35&fontColor=ffffff&fontAlignY=38&desc=Building%20Ideas%20Into%20Digital%20Reality&descAlignY=58&animation=fadeIn" width="100%"/>
+# ⚡ DIMAS WRINTEX
 
-# ⚡ STUDIO CYBER DEVELOPMENT
+### `AI ENGINEER` • `CYBER SECURITY` • `SOFTWARE DEVELOPER`
 
-### `CREATIVITY × TECHNOLOGY × INNOVATION`
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Welcome+to+DIMAS+WRINTEX;AI+Engineering+%7C+Cyber+Security;Building+Intelligent+Systems;Securing+the+Digital+World" />
 
-**Welcome to my digital universe.**
-
-I create, develop, analyze, and transform ideas into digital experiences.
-
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/)
-[![Developer](https://img.shields.io/badge/Developer-Creator-2563EB?style=for-the-badge&logo=visualstudiocode)](#)
-[![AI](https://img.shields.io/badge/AI-Explorer-8B5CF6?style=for-the-badge&logo=openai)](#)
+<img src="https://img.shields.io/badge/AI_ENGINEERING-00F7FF?style=for-the-badge&logo=openai&logoColor=black"/>
+<img src="https://img.shields.io/badge/CYBER_SECURITY-00FF66?style=for-the-badge&logo=kalilinux&logoColor=black"/>
+<img src="https://img.shields.io/badge/DEVELOPER-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
 
 </div>
 
@@ -21,98 +17,106 @@ I create, develop, analyze, and transform ideas into digital experiences.
 
 ## 👨‍💻 ABOUT ME
 
-```yaml
-Name: Studio Cyber Development
-Role: Independent Developer & Digital Creator
+Hello! I'm **Dimas**, an aspiring AI Engineer and Cyber Security Developer.
 
-Specializations:
-  - Android Application Development
-  - Artificial Intelligence Engineering
-  - Game Development
-  - Data Entry & Data Analysis
-  - Novel Writing & Creative Writing
-  - Digital Technology
+I focus on building intelligent systems, developing local AI agents, exploring ethical hacking, and creating secure software.
 
-Mission: Turning Ideas Into Reality
-Mindset: Learn | Build | Improve | Innovate
-```
+My vision is to combine AI, programming, and cybersecurity to build the technology of tomorrow.
 
-## 🚀 WHAT I DO
+---
 
-| Field | Specialization |
+## 🧠 TECHNICAL INTERESTS
+
+| Field | Technologies |
 |---|---|
-| 💻 Development | Android Applications |
-| 🤖 Artificial Intelligence | AI Engineering |
-| 🎮 Game Development | Unity & Godot |
-| 📊 Data | Data Entry & Analysis |
-| 📚 Writing | Novel & Story Creation |
-| 🎨 Creativity | Digital Innovation |
+| 🤖 AI Engineering | Python, Ollama, LLM, AI Agents |
+| 🔐 Cyber Security | Kali Linux, Nmap, Wireshark |
+| 💻 Programming | Python, C#, JavaScript |
+| 🌐 Web Development | HTML, CSS, JavaScript |
+| ⚙️ Automation | Python, Linux, Bash |
+| 🖥️ Infrastructure | Linux, Networking, Servers |
+| 🎮 Game Development | Unity, C# |
 
-## 🛠️ TECHNOLOGY & TOOLS
+---
+
+## 🤖 DIMAS WRINTEX AI LAB
+
+My personal AI ecosystem project.
+
+**AI Agent Architecture:**
+
+- 🧠 Main AI Agent
+- 💻 Coding Agent
+- 🌐 Network Agent
+- 🔐 Cyber Security Agent
+- 🖥️ Server Agent
+
+**Core Principles:**
+- Local AI First
+- Privacy & Security
+- Human Approval Before Actions
+- Modular AI Architecture
+- Open Source Technologies
+
+---
+
+## 🛠️ TOOLS & TECHNOLOGIES
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,cs,java,unity,godot,git,github,vscode,androidstudio&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,js,html,css,cs,linux,bash,git,github,vscode,docker,unity" />
 
 </div>
 
-## 🧠 CURRENT FOCUS
-
-- Building Android applications.
-- Exploring Artificial Intelligence.
-- Learning game development with Unity and Godot.
-- Improving programming and data analysis skills.
-- Creating digital projects and creative stories.
+---
 
 ## 📊 GITHUB STATISTICS
 
-
-<!-- ================= GITHUB STATS ================= -->
-
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=25&duration=2500&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=GITHUB+ANALYTICS;CODING+ACTIVITY;DEVELOPER+STATISTICS" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<br/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
 
-
-
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=9D4EDD&currStreakLabel=00E5FF&sideLabels=FFFFFF&dates=AAAAAA" width="95%"/>
+<img width="95%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
 
 </div>
 
+---
+
+## 🎯 CURRENT MISSIONS
+
+- [ ] Build Local AI Assistant
+- [ ] Develop Multi-Agent AI System
+- [ ] Build Cyber Security Home Lab
+- [ ] Learn Ethical Hacking
+- [ ] Develop Android Applications
+- [ ] Create Automation Tools
+- [ ] Build Secure Software Systems
+
+---
+
+## 🐍 CONTRIBUTION SNAKE
 
 <div align="center">
 
-
-
-
-
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS"/>
-
-### ⚡ KEEP BUILDING. KEEP INNOVATING.
+<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
 
 </div>
 
+---
 
-## 🌐 DEVELOPER PHILOSOPHY
-
-> "Great things are not built in a day. They are built through curiosity, consistency, and innovation."
-
-**Think Beyond Limits. Build Beyond Expectations.**
+## ⚡ DEVELOPER MINDSET
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:1d4ed8,100:020617&height=120&section=footer"/>
+> THINK LIKE AN ENGINEER  
+> BUILD LIKE A DEVELOPER  
+> SECURE LIKE A CYBER SECURITY EXPERT  
+> INNOVATE LIKE AN AI ENGINEER
 
-**© STUDIO CYBER DEVELOPMENT**
+### `BUILD • INNOVATE • SECURE`
 
-`DESIGN · DEVELOP · INNOVATE`
+**DIMAS WRINTEX © 2026**
 
 </div>
